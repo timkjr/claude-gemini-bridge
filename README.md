@@ -12,7 +12,7 @@ The Claude-Gemini Bridge automatically delegates complex code analysis tasks fro
 
 ```bash
 # Clone and install for all projects in one simple process
-git clone https://github.com/your-username/claude-gemini-bridge.git
+git clone https://github.com/tkaufmann/claude-gemini-bridge.git
 cd claude-gemini-bridge
 ./install.sh
 
